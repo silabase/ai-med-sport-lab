@@ -1,19 +1,9 @@
-# AI MED & SPORT LAB — Public LMS Demo
+# AI MED & SPORT LAB — Public Demo V21
 
-Shahram Ajorlou | Educational technology and applied AI
+Shahram Ajorlou | Educational technology portfolio
 
-A public portfolio adaptation of the W01 V20 offline learning prototype. The planned workshop covers prompt engineering for medicine and sport, with five clips and a planned duration of 37 minutes.
+[Live demo](https://silabase.github.io/ai-med-sport-lab/)
 
-## Run
-Open `index.html` in a modern browser, or publish from the root of a GitHub Pages repository.
+The original V20 landing-page layout is retained, with a separate bilingual W01 learning preview. The public demo includes browser-local progress, three sample quiz questions and a local file-selection completeness check. Full course materials, original exam, answer keys and videos are excluded. No login, server upload, payments, certification or live AI integration. AI-assisted development. Institutional branding has been replaced with neutral demo graphics.
 
-## Demonstrated features
-- English/Persian interface and right-to-left layout
-- Five-step learning pathway with browser-local progress
-- Three original sample quiz questions and local scoring
-- Four-group assignment file-selection completeness check
-
-## Scope
-Static HTML, CSS and JavaScript. No server, login, payment, video streaming, instructor grading, certificates or live AI API. No files are transmitted. Use only dummy files. Language switching resets quiz and file selections. Original course resources, institutional branding assets and instructor answer keys are not distributed. This is an AI-assisted public demonstration, not a production LMS or a completed course delivery.
-
-Business portfolio: https://silabase.github.io/ai-business-portfolio/
+Open index.html or deploy the repository root with GitHub Pages.
